@@ -1,0 +1,47 @@
+# Create .gitignore to exclude unnecessary files
+@'
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+portfolio_env/
+new_env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files
+*.pth
+*.pt
+*.h5
+*.npy
+*.csv
+*.pkl
+
+# Logs
+logs/
+*.log
+
+# Models
+models/
+saved_models/
+
+# Streamlit
+.streamlit/
+'@ | Out-File -FilePath ".gitignore" -Encoding UTF8
+
+# Verify file created
+cat .gitignore
